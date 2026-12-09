@@ -18,7 +18,7 @@
     "paths"
   ],
   "author": "grenudi",
-  "license": "MIT",
+  "license": "0BSD",
   "bugs": {
     "url": "https://github.com/PathFinder-org/path-finder-server/issues"
   },
